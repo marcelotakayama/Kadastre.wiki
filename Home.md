@@ -8,7 +8,7 @@ O Kadastre pode ser definido como um CRUD simples voltado para o cadastro, venda
 
 ## Documentação da Aplicação
 
-[Ir até a página](https://github.com/marcelotakayama/Kadastre/wiki/equipe)
+[Ir até a página](https://github.com/marcelotakayama/Kadastre/wiki/Documentação)
 
 ## Estrutura da Aplicação
 
