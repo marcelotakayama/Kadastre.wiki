@@ -14,10 +14,5 @@ A documentação resume todo o projeto em si, tal como o seu objetivo, contexto 
 
 [Visualizar documentação](https://github.com/marcelotakayama/Kadastre/wiki/Documentação)
 
-## Estrutura da Aplicação
-
-Aqui é possível visualizar como o projeto está estruturado e organizado, mostrando o que tem em cada pasta do projeto e qual o objetivo/funcionalidade de cada uma delas.
-
-[Vizualizar estrutura](https://github.com/marcelotakayama/Kadastre/wiki/Estrutura-da-Aplicação)
 
 
