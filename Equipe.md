@@ -23,7 +23,8 @@ Estudante de Ciência da Computação da Universidade Presbiteriana Mackenzie, c
 
 ![](https://avatars0.githubusercontent.com/u/48036019?s=200&u=8d3542167b070e892c9ff7587c62df34c688bfb5&v=4)
 
-Estudante de Ciência da Computação da Universidade Presbiteriana Mackenzie, com interesses em desenvolvimentos de sistemas, principalmente, aplicações web, podendo assim aplicar e expandir o conhecimento em tecnologias front-end, back-end e mobile.
+Estudante de ciência da computação no mackenzie,  experiência em aplicações web,
+tenho interesse em ser desenvolvedor de software em geral.
 
 ### Competências
 
