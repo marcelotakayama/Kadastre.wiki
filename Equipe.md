@@ -9,9 +9,13 @@ Estudante de Ciência da Computação da Universidade Presbiteriana Mackenzie, c
 ### Competências
 
 * Python
+* SQL
 * HTML/CSS
 * JavaScript
 * NodeJS
+* PHP
+* Java
+* Github
 
 ***
 
@@ -24,7 +28,13 @@ Estudante de Ciência da Computação da Universidade Presbiteriana Mackenzie, c
 ### Competências
 
 * Python
+* HTML/CSS
+* JavaScript
+* Assembly
+* C/C++
+* SQL
 * PHP
+* Github
 
 ***
 
@@ -37,6 +47,12 @@ Entusiasta de lógica programática. Me divirto com o inesperado e busco aprende
 ### Competências
 
 * Python
+* HTML/CSS
+* JavaScript
+* SQL
 * Ruby
+* C/C++
+* R
+* Github
 
 
