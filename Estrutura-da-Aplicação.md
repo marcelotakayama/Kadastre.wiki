@@ -1,1 +1,0 @@
-Aqui será colocado como o projeto está estruturado e organizado, o que tem em cada pasta, as funções delas, etc
