@@ -11,7 +11,6 @@ Estudante de Ciência da Computação da Universidade Presbiteriana Mackenzie, c
 * Python
 * HTML/CSS/JS
 * NodeJS
-* Trabalho em Equipe
 
 ***
 
@@ -26,7 +25,6 @@ Estudante de Ciência da Computação da Universidade Presbiteriana Mackenzie, c
 * Python
 * HTML/CSS/JS
 * PHP
-* Trabalho em Equipe
 
 ***
 
@@ -41,6 +39,5 @@ Entusiasta de lógica programática. Me divirto com o inesperado e busco aprende
 * Python
 * HTML/CSS/JS
 * Ruby
-* Trabalho em Equipe
 
 
