@@ -5,9 +5,9 @@ Além disso, por não focar em nenhum público específico, o Kadastre pode ser 
 
 # Contexto de negócio do projeto
 
-* Aonde vai ser executado
-* como vai ser feito, 
-* publico alvo e pessoas afetadas.
+* Internet
+* PHP/HTML/CSS/JS 
+* Qualquer tipo de estabelecimento com interesse em uma plataforma de venda e entrega de produtos
 
 # Diagramas/UML
 
