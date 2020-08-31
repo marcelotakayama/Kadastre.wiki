@@ -9,7 +9,8 @@ Estudante de Ciência da Computação da Universidade Presbiteriana Mackenzie, c
 ### Competências
 
 * Python
-* HTML/CSS/JS
+* HTML/CSS
+* JavaScript
 * NodeJS
 
 ***
@@ -23,7 +24,6 @@ Estudante de Ciência da Computação da Universidade Presbiteriana Mackenzie, c
 ### Competências
 
 * Python
-* HTML/CSS/JS
 * PHP
 
 ***
@@ -37,7 +37,6 @@ Entusiasta de lógica programática. Me divirto com o inesperado e busco aprende
 ### Competências
 
 * Python
-* HTML/CSS/JS
 * Ruby
 
 
