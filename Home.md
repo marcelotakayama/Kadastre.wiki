@@ -20,14 +20,4 @@ Aqui é possível visualizar como o projeto está estruturado e organizado, most
 
 [Vizualizar estrutura](https://github.com/marcelotakayama/Kadastre/wiki/Estrutura-da-Aplicação)
 
-## Requisitos para rodar a aplicação
 
-* Requisito 1
-* Requisito 2
-* Requisito 3
-
-## Como rodar a aplicação
-
-1. Passo 1
-1. Passo 2
-1. Passo 3
