@@ -1,6 +1,6 @@
 # Bem Vindo à Wiki do Kadastre
 
-O Kadastre pode ser definido como um CRUD simples voltado para o cadastro, venda e entrega de produtos diversos, podendo ser utilizado por qualquer empresa que se encaixe na proposta do sistema.
+O Kadastre pode ser definido como um sistema com o público voltado principalmente à restaurantes, onde é possível realizar o cadastro e venda de produtos, como os pratos do cardápio por exemplo.
 
 ## Equipe
 
