@@ -1,6 +1,6 @@
-<h1 align="left">Equipe criadora do Kadastre</h1>
+<h1 align="center">Equipe criadora do Kadastre</h1>
 
-<h2 align="left">Marcelo Takayama</h2>
+<h2 align="center">Marcelo Takayama</h2>
 
 <p align="left">
   <img src="https://avatars1.githubusercontent.com/u/47531526?s=300&u=83711607212ec7912e0ecacb3745d47a12bfa66c&v=4">
