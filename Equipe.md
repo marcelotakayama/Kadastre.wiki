@@ -1,6 +1,6 @@
 <h1 align="center">Equipe criadora do Kadastre</h1>
 
-<h2 align="center">Marcelo Takayama</h2>
+<h2 align="left">Marcelo Takayama</h2>
 
 <p align="left">
   <img src="https://avatars1.githubusercontent.com/u/47531526?s=300&u=83711607212ec7912e0ecacb3745d47a12bfa66c&v=4">
@@ -21,9 +21,9 @@ Estudante de Ciência da Computação da Universidade Presbiteriana Mackenzie, c
 
 ***
 
-<h2 align="center">Cassio Kineipe</h2>
+<h2 align="left">Cassio Kineipe</h2>
 
-<p align="center">
+<p align="left">
   <img src="https://avatars0.githubusercontent.com/u/48036019?s=300&u=8d3542167b070e892c9ff7587c62df34c688bfb5&v=4">
 </p>
 
@@ -43,9 +43,9 @@ Tenho interesse em ser desenvolvedor de software em geral.
 
 ***
 
-<h2 align="center">Rafael Lua</h2>
+<h2 align="left">Rafael Lua</h2>
 
-<p align="center">
+<p align="left">
   <img src="https://avatars1.githubusercontent.com/u/50277486?s=300&u=da27b445f4604061a90828d7484fd39cf8c0ef89&v=4">
 </p>
 
