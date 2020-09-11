@@ -8,11 +8,44 @@ O objetivo do Sistema Kadastre é permitir que um restaurante possa fazer o cada
 * Como vai ser feito: PHP/HTML/CSS/JS 
 * Público alvo e pessoas afetadas: Restaurantes e clientes dos mesmos
 
+# Fronteiras de negócio
+
+* Cliente e restaurante se relacionam com o cadastro e a venda dos produtos no sistema Kadastre
+
+# Lista de atividades que cada elemento participa
+
+### Cliente
+
+* Acessar aplicativo
+* Escolher restaurante
+* Fazer o pedido
+* Receber o pedido
+* Efetuar pagamento
+* Consumir produto
+
+### Aplicativo
+
+* Salvar restaurante
+* Salvar produto
+* Gerar lista de restaurantes
+* Salvar o pedido
+* Realizar pagamento
+
+### Restaurante
+
+* Se cadastrar no Kadastre
+* Cadastrar produtos
+* Preparar pedido
+* Enviar pedido
+* Receber pagamento
+
+
 # Diagramas/UML
 
 ## Diagrama inicial do processo de negócios
 
 ![Regra de negócio](https://media.discordapp.net/attachments/717487742380146700/753048261354323968/Modelagem_teste_6.JPG?width=1442&height=590)
+
 
 ## Diagrama de caso de uso
 
