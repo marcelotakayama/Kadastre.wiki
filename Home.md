@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://media.discordapp.net/attachments/723334474049519627/754077911543447642/Img_Teste.JPG">
+</p>
+
 # Bem Vindo à Wiki do Kadastre
 
 O Kadastre pode ser definido como um sistema voltado principalmente à restaurantes, onde é possível realizar o cadastro e venda de produtos cadastrados pelos mesmos.
