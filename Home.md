@@ -4,7 +4,7 @@
 
 # Bem Vindo à Wiki do Kadastre
 
-O Kadastre pode ser definido como um sistema voltado principalmente à restaurantes, onde é possível realizar o cadastro e venda de produtos cadastrados pelos mesmos.
+O Kadastre pode ser definido como um sistema voltado principalmente à restaurantes, onde é possível realizar a venda e envio de produtos cadastrados pelos mesmos.
 
 ## Equipe
 
