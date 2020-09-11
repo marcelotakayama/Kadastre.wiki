@@ -14,4 +14,9 @@ O objetivo do Sistema Kadastre é permitir que um restaurante possa fazer o cada
 
 ![Regra de negócio](https://media.discordapp.net/attachments/717487742380146700/753048261354323968/Modelagem_teste_6.JPG?width=1442&height=590)
 
+## Diagrama de caso de uso
+
+![Caso de Uso](https://media.discordapp.net/attachments/723334474049519627/753958584999477308/Modelo_Caso_de_Uso.JPG)
+
+
 
