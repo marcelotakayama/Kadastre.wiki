@@ -6,7 +6,7 @@ O objetivo do Sistema Kadastre é permitir que um restaurante possa fazer o cada
 
 * Aonde vai ser executado: Internet
 * Como vai ser feito: PHP/HTML/CSS/JS 
-* Público alvo e pessoas afetadas: Restaurantes e os clientes dos mesmos
+* Público alvo e pessoas afetadas: Restaurantes e clientes dos mesmos
 
 # Diagramas/UML
 
