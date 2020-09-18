@@ -25,7 +25,7 @@ O Kadastre pode ser definido como um sistema voltado principalmente à restauran
 <tr>
 <td><a href="https://github.com/marcelotakayama/Kadastre/wiki/Documentação#sobre-o-projeto-1">Sobre o Kadastre</a></td>
 <td><a href="https://github.com/marcelotakayama/Kadastre/wiki/Equipe#equipe-criadora-do-kadastre">Equipe do Projeto</a></td>
-<td><a href="https://github.com/marcelotakayama/Kadastre/wiki/Documentação#diagramas">Documentação</a></td>
+<td><a href="https://github.com/marcelotakayama/Kadastre/wiki/Documentação">Documentação</a></td>
 </tr>
 <tr>
 <td>Uma introdução rápida sobre o Kadastre, onde você pode adquirir uma visão geral do projeto</td>
