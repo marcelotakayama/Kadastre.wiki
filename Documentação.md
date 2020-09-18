@@ -39,6 +39,13 @@ O objetivo do Sistema Kadastre é permitir que um restaurante possa fazer o cada
 * Enviar pedido
 * Receber pagamento
 
+# Dicionário de dados
+
+| 1| 2 | 3 |
+| :---: |     :---:      |          :---: |
+| 1.1   | 2.1     | 3.1    |
+| 1.2   | 2.2     | 3.2      |
+
 
 # Diagramas/UML
 
