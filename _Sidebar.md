@@ -1,5 +1,7 @@
 <h1>Wiki do Kadastre</h1>
 
+<h2>Geral</h2>
+
 * <a href="https://github.com/marcelotakayama/Kadastre/wiki">Home</a>
 * <a href="https://github.com/marcelotakayama/Kadastre/wiki/Equipe">Equipe</a>
 * <a href="https://github.com/marcelotakayama/Kadastre/wiki/Documentação">Documentação</a>
