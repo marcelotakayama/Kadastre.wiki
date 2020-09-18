@@ -9,6 +9,10 @@
 <h2>Documentação</h2>
 
 * <a href="https://github.com/marcelotakayama/Kadastre/wiki/Documentação#sobre-o-projeto">Sobre</a>
+* <a href="https://github.com/marcelotakayama/Kadastre/wiki/Documentação#documentações">Documentações</a>
+* <a href="https://github.com/marcelotakayama/Kadastre/wiki/Documentação#diagramas">Diagramas</a>
+
+
 
 
 
