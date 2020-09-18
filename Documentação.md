@@ -1,5 +1,3 @@
-<h1>Documentação do Kadastre</h1>
-
 <h3>Sobre o Projeto</h3>
 <ul>
 <li><a href="#objetivoProjeto">Objetivo</a> 
