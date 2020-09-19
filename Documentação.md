@@ -60,7 +60,7 @@ O objetivo do Sistema Kadastre é permitir que um restaurante possa fazer o cada
 
 ## Dicionário de dados
 
-<table role="table" border="1">
+<table role="table" border="3">
 <thead>
 <tr>
 <th>Classe</th>
