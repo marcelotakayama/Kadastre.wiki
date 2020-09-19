@@ -60,10 +60,68 @@ O objetivo do Sistema Kadastre é permitir que um restaurante possa fazer o cada
 
 ## Dicionário de dados
 
-| 1| 2 | 3 |
-| :---: |     :---:      |          :---: |
-| 1.1   | 2.1     | 3.1    |
-| 1.2   | 2.2     | 3.2      |
+<table role="table" border="1">
+<thead>
+<tr>
+<th>Classe</th>
+<th>Tipo</th>
+<th>Nome</th>
+<th>Ação</th>
+<th>Descrição</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">Pessoa</td>
+<td align="center">Ator</td>
+<td align="center">Cliente</td>
+<td align="center">Requisitar Pedido</td>
+<td align="center">Escolher restaurante e encomendar o pedido pelo aplicativo</td>
+</tr>
+<tr>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center">Acompanhar Entrega</td>
+<td align="center">Acompanhar envio do pedido</td>
+</tr>
+<tr>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center">Pagar Pedido</td>
+<td align="center">Pagar pedido pelo sistema</td>
+</tr>
+<tr>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center">Avaliar Entrega</td>
+<td align="center">Escrever feedback da entrega via aplicativo</td>
+</tr>
+<tr>
+<td align="center">Pessoa</td>
+<td align="center">Ator</td>
+<td align="center">Restaurante</td>
+<td align="center">Ver pedido</td>
+<td align="center">Vizualizar pedido para prepará-lo</td>
+</tr>
+<tr>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center">Acompanhar entrega</td>
+<td align="center">Acompanhar o envio do pedido</td>
+</tr>
+<tr>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center">Receber Pagamento</td>
+<td align="center">Emitir e aceitar pagamento via aplicativo</td>
+</tr>
+</tbody>
+</table>
 
 ***
 
