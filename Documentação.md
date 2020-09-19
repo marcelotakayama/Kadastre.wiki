@@ -1,22 +1,3 @@
-<h3>Sobre o Projeto</h3>
-<ul>
-<li><a href="#objetivoProjeto">Objetivo</a> 
-<li><a href="#contextoNegocio">Contexto de negócio do projeto</a></li>
-<li><a href="#fronteirasNegocio">Fronteiras de negócio</a></li>
-</ul>
-<h3>Documentações</h3>
-<ul>
-<li><a href="#listaAtividades">Lista de atividades que cada elemento participa</a></li>
-<li><a href="#dicionarioDados">Dicionário de Dados</a></li>
-</ul>
-<h3>Diagramas</h3>
-<ul>
-<li><a href="#diagramaInicial">Diagrama inicial do processo de negócios</a></li>
-<li><a href="#diagramaUso">Diagrama de caso de uso</a></li>
-</ul>
-
-<br>
-
 <h1>Sobre o Projeto</h1>
 
 <a id="objetivoProjeto" class="anchor" aria-hidden="true"></a>
