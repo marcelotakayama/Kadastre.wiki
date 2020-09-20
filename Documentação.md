@@ -132,12 +132,16 @@ O objetivo do Sistema Kadastre é permitir que um restaurante possa fazer o cada
 ![Regra de negócio](https://media.discordapp.net/attachments/723334474049519627/757091804460875846/Fluxograma.JPG?width=1051&height=677)
 
 ***
-<a id="especUso" class="anchor" aria-hidden="true"></a>
 
 <h1>Especificações dos casos de uso</h1>
 
+<a id="fazPedido" class="anchor" aria-hidden="true"></a>
 <h2>Fazer Pedido</h2>
+
+<a id="efetuaPagamento" class="anchor" aria-hidden="true"></a>
 <h2>Efetuar Pagamento</h2>
+
+<a id="acompanhaEntrega" class="anchor" aria-hidden="true"></a>
 <h2>Acompanhar Entrega</h2>
 
 ***
