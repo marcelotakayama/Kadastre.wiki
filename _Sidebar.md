@@ -23,6 +23,12 @@
 
 * <a href="https://github.com/marcelotakayama/Kadastre/wiki/Documentação#fluxograma">Fluxograma</a>
 
+<h3>Especificações dos casos de uso</h3>
+
+* <a href="https://github.com/marcelotakayama/Kadastre/wiki/Documentação#fazPedido">Fazer Pedido</a>
+* <a href="https://github.com/marcelotakayama/Kadastre/wiki/Documentação#efetuaPagamento">Efetuar Pagamento</a>
+* <a href="https://github.com/marcelotakayama/Kadastre/wiki/Documentação#acompanhaEntrega">Acompanhar Entrega</a>
+
 <h3>Diagramas</h3>
 
 * <a href="https://github.com/marcelotakayama/Kadastre/wiki/Documentação#diagramaInicial">Diagrama inicial do processo de negócios</a>
