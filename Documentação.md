@@ -127,6 +127,8 @@ O objetivo do Sistema Kadastre é permitir que um restaurante possa fazer o cada
 
 <h1>Fluxograma</h1>
 
+<a id="fluxograma" class="anchor" aria-hidden="true"></a>
+
 ![Regra de negócio](https://media.discordapp.net/attachments/723334474049519627/757091804460875846/Fluxograma.JPG?width=1051&height=677)
 
 ***
