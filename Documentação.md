@@ -138,17 +138,17 @@ O objetivo do Sistema Kadastre é permitir que um restaurante possa fazer o cada
 <a id="fazPedido" class="anchor" aria-hidden="true"></a>
 <h2>Fazer Pedido</h2>
 
-![Fazer Pedido](https://media.discordapp.net/attachments/723334474049519627/757327176000602193/unknown.png)
+![Fazer Pedido](https://media.discordapp.net/attachments/723334474049519627/757328104070054039/Capturar11.JPG?width=1442&height=266)
 
 <a id="acompanhaEntrega" class="anchor" aria-hidden="true"></a>
 <h2>Acompanhar Entrega</h2>
 
-![Acompanhar Entrega](https://media.discordapp.net/attachments/723334474049519627/757327253758672946/unknown.png)
+![Acompanhar Entrega](https://media.discordapp.net/attachments/723334474049519627/757328117634171100/Capturar22.JPG?width=1442&height=268)
 
 <a id="efetuaPagamento" class="anchor" aria-hidden="true"></a>
 <h2>Efetuar Pagamento</h2>
 
-![Efetuar Pagamento](https://media.discordapp.net/attachments/723334474049519627/757327327326765056/unknown.png)
+![Efetuar Pagamento](https://media.discordapp.net/attachments/723334474049519627/757328111971860581/Capturar33.JPG?width=1442&height=267)
 
 ***
 
