@@ -100,7 +100,7 @@ O objetivo do Sistema Kadastre é permitir que um restaurante possa fazer o cada
 <td align="center">Escrever feedback da entrega via aplicativo</td>
 </tr>
 <tr>
-<td align="center">Pessoa</td>
+<td align="center">Empresa</td>
 <td align="center">Ator</td>
 <td align="center">Restaurante</td>
 <td align="center">Ver pedido</td>
