@@ -138,11 +138,11 @@ O objetivo do Sistema Kadastre é permitir que um restaurante possa fazer o cada
 <a id="fazPedido" class="anchor" aria-hidden="true"></a>
 <h2>Fazer Pedido</h2>
 
-<a id="efetuaPagamento" class="anchor" aria-hidden="true"></a>
-<h2>Efetuar Pagamento</h2>
-
 <a id="acompanhaEntrega" class="anchor" aria-hidden="true"></a>
 <h2>Acompanhar Entrega</h2>
+
+<a id="efetuaPagamento" class="anchor" aria-hidden="true"></a>
+<h2>Efetuar Pagamento</h2>
 
 ***
 
