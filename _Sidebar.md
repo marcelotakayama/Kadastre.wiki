@@ -18,13 +18,14 @@
 
 * <a href="https://github.com/marcelotakayama/Kadastre/wiki/Documentação#listaAtividades">Lista de atividades que cada elemento participa</a>
 * <a href="https://github.com/marcelotakayama/Kadastre/wiki/Documentação#dicionarioDados">Dicionário de Dados</a>
-* <a href="https://github.com/marcelotakayama/Kadastre/wiki/Documentação#dicionarioDados">Dicionário de Dados</a>
-
-
 
 <h3>Fluxograma</h3>
 
 * <a href="https://github.com/marcelotakayama/Kadastre/wiki/Documentação#fluxograma">Fluxograma</a>
+
+<h3>Especificações de requisitos de software</h3>
+
+* <a href="https://github.com/marcelotakayama/Kadastre/wiki/Documentação#especReq">Requisitos de software</a>
 
 <h3>Especificações dos casos de uso</h3>
 
