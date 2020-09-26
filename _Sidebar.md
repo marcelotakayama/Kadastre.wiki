@@ -35,7 +35,7 @@
 
 <h3>Diagramas</h3>
 
-* <a href="https://github.com/marcelotakayama/Kadastre/wiki/Documentação#diagramaInicial">Diagrama inicial do processo de negócios</a>
+* <a href="https://github.com/marcelotakayama/Kadastre/wiki/Documentação#diagramaInicial">Processo de negócios</a>
 * <a href="https://github.com/marcelotakayama/Kadastre/wiki/Documentação#diagramaUso">Diagrama de caso de uso</a>
 
 <h3>Vídeo Explicativo</h3>
