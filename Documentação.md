@@ -127,7 +127,7 @@ O objetivo do Sistema Kadastre é permitir que um restaurante possa fazer o cada
 
 <a id="diagramaUso" class="anchor" aria-hidden="true"></a>
 
-### Diagrama de caso de uso
+# Diagrama de caso de uso
 
 <p align="center">
 <img src="https://media.discordapp.net/attachments/723334474049519627/757066924998918265/Caso_de_Uso.JPG?width=647&height=677"></img>
