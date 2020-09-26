@@ -125,6 +125,16 @@ O objetivo do Sistema Kadastre é permitir que um restaurante possa fazer o cada
 
 ***
 
+<a id="diagramaUso" class="anchor" aria-hidden="true"></a>
+
+### Diagrama de caso de uso
+
+<p align="center">
+<img src="https://media.discordapp.net/attachments/723334474049519627/757066924998918265/Caso_de_Uso.JPG?width=647&height=677"></img>
+</p>
+
+***
+
 <h1>Fluxograma</h1>
 
 <a id="fluxograma" class="anchor" aria-hidden="true"></a>
@@ -162,14 +172,6 @@ O objetivo do Sistema Kadastre é permitir que um restaurante possa fazer o cada
 <a id="diagramaInicial" class="anchor" aria-hidden="true"></a>
 
 ![Regra de negócio](https://cdn.discordapp.com/attachments/723334474049519627/758143885917683732/Modelo_Restaurante_Para_Software_3.0.png?width=1211&height=677)
-
-<a id="diagramaUso" class="anchor" aria-hidden="true"></a>
-
-### Diagrama de caso de uso
-
-<p align="center">
-<img src="https://media.discordapp.net/attachments/723334474049519627/757066924998918265/Caso_de_Uso.JPG?width=647&height=677"></img>
-</p>
 
 ***
 
