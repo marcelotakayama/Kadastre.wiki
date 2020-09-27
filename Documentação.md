@@ -177,7 +177,7 @@ O objetivo do Sistema Kadastre é permitir que um restaurante possa fazer o cada
 
 <h1>Vídeo Explicativo</h1>
 
-https://www.youtube.com/watch?v=Xc-pQsielPs
+https://youtu.be/Xc-pQsielPs
 
 
 
