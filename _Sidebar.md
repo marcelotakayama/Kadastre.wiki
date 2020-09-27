@@ -40,6 +40,6 @@
 
 <h3>Vídeo Explicativo</h3>
 
-
+* <a href="https://youtu.be/Xc-pQsielPs">Vídeo sobre o projeto</a>
 
 
