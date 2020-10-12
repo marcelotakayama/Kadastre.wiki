@@ -70,21 +70,21 @@ O objetivo do Sistema Kadastre é permitir que um restaurante possa fazer o cada
 <tr>
 <td align="center"></td>
 <td align="center"></td>
-<td align="center"></td>
+
 <td align="center">Acompanhar Entrega</td>
 <td align="center">Acompanhar envio do pedido</td>
 </tr>
 <tr>
 <td align="center"></td>
 <td align="center"></td>
-<td align="center"></td>
+
 <td align="center">Pagar Pedido</td>
 <td align="center">Pagar pedido pelo sistema</td>
 </tr>
 <tr>
 <td align="center"></td>
 <td align="center"></td>
-<td align="center"></td>
+
 <td align="center">Avaliar Entrega</td>
 <td align="center">Escrever feedback da entrega via aplicativo</td>
 </tr>
@@ -97,14 +97,14 @@ O objetivo do Sistema Kadastre é permitir que um restaurante possa fazer o cada
 <tr>
 <td align="center"></td>
 <td align="center"></td>
-<td align="center"></td>
+
 <td align="center">Acompanhar entrega</td>
 <td align="center">Acompanhar o envio do pedido</td>
 </tr>
 <tr>
 <td align="center"></td>
 <td align="center"></td>
-<td align="center"></td>
+
 <td align="center">Receber Pagamento</td>
 <td align="center">Emitir e aceitar pagamento via aplicativo</td>
 </tr>
