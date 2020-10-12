@@ -40,14 +40,6 @@ O objetivo do Sistema Kadastre é permitir que um restaurante possa fazer o cada
 * Efetuar pagamento
 * Consumir produto
 
-### Aplicativo
-
-* Salvar restaurante
-* Salvar produto
-* Gerar lista de restaurantes
-* Salvar o pedido
-* Realizar pagamento
-
 ### Restaurante
 
 * Se cadastrar no Kadastre
