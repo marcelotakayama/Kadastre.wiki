@@ -29,7 +29,7 @@ O objetivo do Sistema Kadastre é permitir que um restaurante possa fazer o cada
 
 <a id="listaAtividades" class="anchor" aria-hidden="true"></a>
 
-## Lista de atividades que cada elemento participa
+## Lista de atividades que cada ator participa
 
 ### Cliente
 
