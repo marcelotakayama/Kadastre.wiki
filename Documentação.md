@@ -118,7 +118,7 @@ O objetivo do Sistema Kadastre é permitir que um restaurante possa fazer o cada
 # Diagrama de caso de uso
 
 <p align="center">
-<img src="https://media.discordapp.net/attachments/723334474049519627/757066924998918265/Caso_de_Uso.JPG?width=647&height=677"></img>
+<img src="https://media.discordapp.net/attachments/766800844825427999/766801003151622155/unknown.png?width=691&height=677"></img>
 </p>
 
 ***
@@ -127,31 +127,31 @@ O objetivo do Sistema Kadastre é permitir que um restaurante possa fazer o cada
 
 <a id="fluxograma" class="anchor" aria-hidden="true"></a>
 
-![Regra de negócio](https://cdn.discordapp.com/attachments/723334474049519627/765221993309143080/unknown.png?width=1051&height=677)
+![Regra de negócio](https://media.discordapp.net/attachments/766800844825427999/766801039248326666/unknown.png)
 
 ***
 <a id="especReq" class="anchor" aria-hidden="true"></a>
 
 # Especificação de requisitos de software
 
-![Tabela de requisitos](https://media.discordapp.net/attachments/723334474049519627/759538295222435911/Tabelas.JPG) 
+![Tabela de requisitos](https://media.discordapp.net/attachments/766800844825427999/766801076044562442/unknown.png) 
 
 <h1>Especificações dos casos de uso (inicial)</h1>
 
 <a id="fazPedido" class="anchor" aria-hidden="true"></a>
 <h2>Fazer Pedido</h2>
 
-![Fazer Pedido](https://media.discordapp.net/attachments/723334474049519627/757328104070054039/Capturar11.JPG?width=1442&height=266)
+![Fazer Pedido](https://media.discordapp.net/attachments/766800844825427999/766801121904951306/unknown.png)
 
 <a id="acompanhaEntrega" class="anchor" aria-hidden="true"></a>
 <h2>Acompanhar Entrega</h2>
 
-![Acompanhar Entrega](https://media.discordapp.net/attachments/723334474049519627/757328117634171100/Capturar22.JPG?width=1442&height=268)
+![Acompanhar Entrega](https://media.discordapp.net/attachments/766800844825427999/766801180831121450/unknown.png)
 
 <a id="efetuaPagamento" class="anchor" aria-hidden="true"></a>
 <h2>Efetuar Pagamento</h2>
 
-![Efetuar Pagamento](https://media.discordapp.net/attachments/723334474049519627/757328111971860581/Capturar33.JPG?width=1442&height=267)
+![Efetuar Pagamento](https://media.discordapp.net/attachments/766800844825427999/766801241803063326/unknown.png)
 
 ***
 
@@ -159,7 +159,7 @@ O objetivo do Sistema Kadastre é permitir que um restaurante possa fazer o cada
 
 <a id="diagramaInicial" class="anchor" aria-hidden="true"></a>
 
-![Regra de negócio](https://cdn.discordapp.com/attachments/723334474049519627/758143885917683732/Modelo_Restaurante_Para_Software_3.0.png?width=1211&height=677)
+![Regra de negócio](https://media.discordapp.net/attachments/766800844825427999/766801313135591425/unknown.png)
 
 ***
 
