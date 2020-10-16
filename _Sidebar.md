@@ -16,6 +16,7 @@
 
 <h3>Documentações</h3>
 
+* <a href="https://github.com/marcelotakayama/Kadastre/wiki/Documentação#diagramaInicial">Processo de negócios</a>
 * <a href="https://github.com/marcelotakayama/Kadastre/wiki/Documentação#listaAtividades">Lista de atividades que cada elemento participa</a>
 * <a href="https://github.com/marcelotakayama/Kadastre/wiki/Documentação#dicionarioDados">Dicionário de Dados</a>
 
@@ -35,7 +36,6 @@
 
 <h3>Diagramas</h3>
 
-* <a href="https://github.com/marcelotakayama/Kadastre/wiki/Documentação#diagramaInicial">Processo de negócios</a>
 * <a href="https://github.com/marcelotakayama/Kadastre/wiki/Documentação#diagramaUso">Diagrama de caso de uso</a>
 
 <h3>Vídeo Explicativo</h3>
