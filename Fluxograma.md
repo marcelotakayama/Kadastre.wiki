@@ -1,0 +1,1 @@
+![Regra de negócio](https://media.discordapp.net/attachments/766800844825427999/766801039248326666/unknown.png)
