@@ -1,5 +1,3 @@
-<a id="objetivoProjeto" class="anchor" aria-hidden="true"></a>
-
 <h2>Objetivo</h2>
 
 <p>
