@@ -160,9 +160,7 @@ O objetivo do Sistema Kadastre é permitir que um restaurante possa fazer o cada
 
 # Especificação de requisitos de software
 
-![Tabela de requisitos](https://media.discordapp.net/attachments/766800844825427999/766801076044562442/unknown.png) 
-
-<h1>Especificações dos casos de uso (inicial)</h1>
+<h1>Especificações dos casos de uso </h1>
 
 <a id="fazPedido" class="anchor" aria-hidden="true"></a>
 <h2>Fazer Pedido</h2>
