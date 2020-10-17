@@ -25,6 +25,7 @@
 <h3>Diagramas</h3>
 
 * <a href="https://github.com/marcelotakayama/Kadastre/wiki/Diagramas#diagrama-de-classe-de-domínio">Diagrama de classe de domínio</a>
+* <a href="https://github.com/marcelotakayama/Kadastre/wiki/Diagramas#dicionário-de-dados-do-diagrama-de-classes">Dicionário de dados do diagrama de classes</a>
 * <a href="https://github.com/marcelotakayama/Kadastre/wiki/Diagramas#diagramaUso">Diagrama de caso de uso</a>
 
 <h3>Documentações</h3>
