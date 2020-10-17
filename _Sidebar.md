@@ -35,7 +35,7 @@
 
 <h3>Fluxograma</h3>
 
-* <a href="https://github.com/marcelotakayama/Kadastre/wiki/Documentação#fluxograma">Fluxograma</a>
+* <a href="https://github.com/marcelotakayama/Kadastre/wiki/Fluxograma">Fluxograma</a>
 
 <h3>Especificações de requisitos de software</h3>
 
