@@ -22,12 +22,6 @@
 
 ***
 
-<h1>Fluxograma</h1>
-
-<a href="https://github.com/marcelotakayama/Kadastre/wiki/Fluxograma">Página com o fluxograma do projeto</a>
-
-***
-
 <h1>Especificações dos casos de uso </h1>
 
 <a href="https://github.com/marcelotakayama/Kadastre/wiki/Especificações-de-casos-de-uso">Página com as especificações dos casos de uso</a>
