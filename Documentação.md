@@ -33,19 +33,7 @@ O objetivo do Sistema Kadastre é permitir que um restaurante possa fazer o cada
 
 <h1>Diagramas</h1>
 
-## Diagrama de classe de domínio
-
-<p align="center">
-<img src="https://media.discordapp.net/attachments/766800844825427999/766801366567616532/unknown.png?width=730&height=677"></img>
-</p>
-
-<a id="diagramaUso" class="anchor" aria-hidden="true"></a>
-
-## Diagrama de caso de uso
-
-<p align="center">
-<img src="https://media.discordapp.net/attachments/766800844825427999/766801003151622155/unknown.png?width=691&height=677"></img>
-</p>
+<a href="https://github.com/marcelotakayama/Kadastre/wiki/Diagramas">Página com os diagramas</a>
 
 <h1>Documentações</h1>
 
