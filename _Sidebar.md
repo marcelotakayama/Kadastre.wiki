@@ -10,9 +10,9 @@
 
 <h3>Sobre o Projeto</h3>
 
-* <a href="https://github.com/marcelotakayama/Kadastre/wiki/Documentação#objetivoProjeto">Objetivo</a>
-* <a href="https://github.com/marcelotakayama/Kadastre/wiki/Documentação#contextoNegocio">Contexto de Negócio</a>
-* <a href="https://github.com/marcelotakayama/Kadastre/wiki/Documentação#fronteirasNegocio">Fronteiras de Negócio</a>
+* <a href="https://github.com/marcelotakayama/Kadastre/wiki/Sobre-o-projeto#objetivo">Objetivo</a>
+* <a href="https://github.com/marcelotakayama/Kadastre/wiki/Sobre-o-projeto#contexto-de-negócio-do-projeto">Contexto de Negócio</a>
+* <a href="https://github.com/marcelotakayama/Kadastre/wiki/Sobre-o-projeto#fronteiras-de-negócio">Fronteiras de Negócio</a>
 
 <h3>Processos de Negócio</h3>
 
