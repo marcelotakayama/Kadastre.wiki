@@ -1,5 +1,3 @@
-<h1>Processos de Negócio</h1>
-
 ### Fazer Pedido - Visão Cliente
 <a id="clientePedido" class="anchor" aria-hidden="true"></a>
 ![Regra de negócio](https://media.discordapp.net/attachments/766800844825427999/767083316917960755/unknown.png?width=1442&height=494)
