@@ -1,5 +1,3 @@
-<h1>Documentações</h1>
-
 ## Lista de atividades que cada ator participa
 
 ### Cliente
