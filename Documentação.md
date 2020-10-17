@@ -14,6 +14,8 @@
 
 <a href="https://github.com/marcelotakayama/Kadastre/wiki/Diagramas">Página com os diagramas</a>
 
+***
+
 <h1>Documentações</h1>
 
 <a href="https://github.com/marcelotakayama/Kadastre/wiki/Documentações">Página com documentações gerais do projeto</a>
