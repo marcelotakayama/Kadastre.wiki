@@ -37,10 +37,6 @@
 
 * <a href="https://github.com/marcelotakayama/Kadastre/wiki/Fluxograma">Fluxograma</a>
 
-<h3>Especificações de requisitos de software</h3>
-
-* <a href="https://github.com/marcelotakayama/Kadastre/wiki/Documentação#especReq">Requisitos de software</a>
-
 <h3>Especificações dos casos de uso</h3>
 
 * <a href="https://github.com/marcelotakayama/Kadastre/wiki/Documentação#fazPedido">Fazer Pedido</a>
