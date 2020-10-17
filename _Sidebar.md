@@ -16,11 +16,11 @@
 
 <h3>Processos de Negócio</h3>
 
-* <a href="https://github.com/marcelotakayama/Kadastre/wiki/Documentação#fazer-pedido---visão-cliente">Fazer Pedido - Visão Cliente</a>
-* <a href="https://github.com/marcelotakayama/Kadastre/wiki/Documentação#fazer-pedido---visão-aplicativo">Fazer Pedido - Visão Aplicativo</a>
-* <a href="https://github.com/marcelotakayama/Kadastre/wiki/Documentação#fazer-pedido---visão-restaurante">Fazer Pedido - Visão Restaurante</a>
-* <a href="https://github.com/marcelotakayama/Kadastre/wiki/Documentação#acompanhar-entrega---visão-restauranteaplicativo">Acompanhar Entrega - Visão Restaurante/Aplicativo</a>
-* <a href="https://github.com/marcelotakayama/Kadastre/wiki/Documentação#acompanhar-entrega---visão-clienteaplicativo">Acompanhar entrega - Visão Cliente/Aplicativo</a>
+* <a href="https://github.com/marcelotakayama/Kadastre/wiki/Processos-de-Negócio#fazer-pedido---visão-cliente">Fazer Pedido - Visão Cliente</a>
+* <a href="https://github.com/marcelotakayama/Kadastre/wiki/Processos-de-Negócio#fazer-pedido---visão-aplicativo">Fazer Pedido - Visão Aplicativo</a>
+* <a href="https://github.com/marcelotakayama/Kadastre/wiki/Processos-de-Negócio#fazer-pedido---visão-restaurante">Fazer Pedido - Visão Restaurante</a>
+* <a href="https://github.com/marcelotakayama/Kadastre/wiki/Processos-de-Negócio#acompanhar-entrega---visão-restauranteaplicativo">Acompanhar Entrega - Visão Restaurante/Aplicativo</a>
+* <a href="https://github.com/marcelotakayama/Kadastre/wiki/Processos-de-Negócio#acompanhar-entrega---visão-clienteaplicativo">Acompanhar entrega - Visão Cliente/Aplicativo</a>
 
 <h3>Diagramas</h3>
 
