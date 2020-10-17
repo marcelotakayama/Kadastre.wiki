@@ -1,7 +1,7 @@
 <h2>Fazer Pedido</h2>
 
 ![Fazer Pedido](https://media.discordapp.net/attachments/766800844825427999/766801121904951306/unknown.png)
-![Fazer Pedido](https://media.discordapp.net/attachments/766800844825427999/766812597613625384/unknown.png)
+![Fazer Pedido](https://media.discordapp.net/attachments/766800844825427999/767152963646259230/unknown.png)
 
 <h2>Acompanhar Entrega</h2>
 
