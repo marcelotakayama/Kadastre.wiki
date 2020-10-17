@@ -22,6 +22,11 @@
 * <a href="https://github.com/marcelotakayama/Kadastre/wiki/Documentação#acompanhar-entrega---visão-restauranteaplicativo">Acompanhar Entrega - Visão Restaurante/Aplicativo</a>
 * <a href="https://github.com/marcelotakayama/Kadastre/wiki/Documentação#acompanhar-entrega---visão-clienteaplicativo">Acompanhar entrega - Visão Cliente/Aplicativo</a>
 
+<h3>Diagramas</h3>
+
+* <a href="https://github.com/marcelotakayama/Kadastre/wiki/Documentação#diagrama-de-classe-de-domínio">Diagrama de classe de domínio</a>
+* <a href="https://github.com/marcelotakayama/Kadastre/wiki/Documentação#diagramaUso">Diagrama de caso de uso</a>
+
 <h3>Documentações</h3>
 
 * <a href="https://github.com/marcelotakayama/Kadastre/wiki/Documentação#listaAtividades">Lista de atividades que cada elemento participa</a>
@@ -40,10 +45,6 @@
 * <a href="https://github.com/marcelotakayama/Kadastre/wiki/Documentação#fazPedido">Fazer Pedido</a>
 * <a href="https://github.com/marcelotakayama/Kadastre/wiki/Documentação#acompanhaEntrega">Acompanhar Entrega</a>
 * <a href="https://github.com/marcelotakayama/Kadastre/wiki/Documentação#efetuaPagamento">Efetuar Pagamento</a>
-
-<h3>Diagramas</h3>
-
-* <a href="https://github.com/marcelotakayama/Kadastre/wiki/Documentação#diagramaUso">Diagrama de caso de uso</a>
 
 <h3>Vídeo Explicativo</h3>
 
