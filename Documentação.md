@@ -25,12 +25,7 @@ O objetivo do Sistema Kadastre é permitir que um restaurante possa fazer o cada
 
 ***
 
-<h1>Documentações</h1>
-
-<a id="listaAtividades" class="anchor" aria-hidden="true"></a>
-
-
-<h2>Processos de Negócio</h2>
+<h1>Processos de Negócio</h1>
 
 ### Fazer Pedido - Visão Cliente
 <a id="clientePedido" class="anchor" aria-hidden="true"></a>
@@ -53,6 +48,13 @@ O objetivo do Sistema Kadastre é permitir que um restaurante possa fazer o cada
 ![Regra de negócio](https://media.discordapp.net/attachments/766800844825427999/767086571505188914/unknown.png?width=661&height=677)
 
 <a id="dicionarioDados" class="anchor" aria-hidden="true"></a>
+
+***
+
+<h1>Documentações</h1>
+
+<a id="listaAtividades" class="anchor" aria-hidden="true"></a>
+
 ***
 
 ## Lista de atividades que cada ator participa
