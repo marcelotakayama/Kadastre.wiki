@@ -23,6 +23,7 @@
 * <a href="https://github.com/marcelotakayama/Kadastre/wiki/Documentação#acompanhar-entrega---visão-clienteaplicativo">Acompanhar entrega - Visão Cliente/Aplicativo</a>
 
 <h3>Documentações</h3>
+
 * <a href="https://github.com/marcelotakayama/Kadastre/wiki/Documentação#listaAtividades">Lista de atividades que cada elemento participa</a>
 * <a href="https://github.com/marcelotakayama/Kadastre/wiki/Documentação#dicionarioDados">Dicionário de Dados</a>
 
