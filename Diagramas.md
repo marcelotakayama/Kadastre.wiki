@@ -1,5 +1,3 @@
-<h1>Diagramas</h1>
-
 ## Diagrama de classe de domínio
 
 <p align="center">
