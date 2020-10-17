@@ -2,9 +2,9 @@
 
 <h2>Geral</h2>
 
-* <a href="https://github.com/marcelotakayama/Kadastre/Sobre-o-projeto">Home</a>
-* <a href="https://github.com/marcelotakayama/Kadastre/Sobre-o-projeto/Equipe">Equipe</a>
-* <a href="https://github.com/marcelotakayama/Kadastre/Sobre-o-projeto/Documentação">Documentação</a>
+* <a href="https://github.com/marcelotakayama/Kadastre/wiki">Home</a>
+* <a href="https://github.com/marcelotakayama/Kadastre/wiki/Equipe">Equipe</a>
+* <a href="https://github.com/marcelotakayama/Kadastre/wiki/Documentação">Documentação</a>
 
 <h2>Documentação</h2>
 
