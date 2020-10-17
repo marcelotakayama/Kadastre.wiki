@@ -1,36 +1,36 @@
 <h1>Wiki do Kadastre</h1>
 
-<h1>Sobre o Projeto</h1>
+<h2>Sobre o Projeto</h2>
 
 * <a href="https://github.com/marcelotakayama/Kadastre/wiki/Sobre-o-projeto">Página com informações gerais sobre o projeto</a>
 
 ***
 
-<h1>Processos de Negócio</h1>
+<h2>Processos de Negócio</h2>
 
 * <a href="https://github.com/marcelotakayama/Kadastre/wiki/Processos-de-Negócio">Página com os processos de negócio</a>
 
 ***
 
-<h1>Diagramas</h1>
+<h2>Diagramas</h2>
 
 * <a href="https://github.com/marcelotakayama/Kadastre/wiki/Diagramas">Página com os diagramas</a>
 
 ***
 
-<h1>Documentações</h1>
+<h2>Documentações</h2>
 
 * <a href="https://github.com/marcelotakayama/Kadastre/wiki/Documentações">Página com documentações gerais do projeto</a>
 
 ***
 
-<h1>Especificações dos casos de uso </h1>
+<h2>Especificações dos casos de uso </h2>
 
 * <a href="https://github.com/marcelotakayama/Kadastre/wiki/Especificações-de-casos-de-uso">Página com as especificações dos casos de uso</a>
 
 ***
 
-<h1>Vídeo Explicativo</h1>
+<h2>Vídeo Explicativo</h2>
 
 * https://youtu.be/Xc-pQsielPs
 
