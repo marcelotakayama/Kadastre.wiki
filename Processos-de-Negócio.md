@@ -10,7 +10,7 @@
 <a id="restaurantePedido" class="anchor" aria-hidden="true"></a>
 ![Regra de negócio](https://media.discordapp.net/attachments/766800844825427999/767085306540720138/unknown.png?width=660&height=677)
 
-### Acompanhar Entrega - Visão Restaurante/Aplicativo
+### Acompanhar Entrega - Visão Restaurante
 <a id="entregaRestaurante" class="anchor" aria-hidden="true"></a>
 ![Regra de negócio](https://media.discordapp.net/attachments/766800844825427999/767086084080533534/unknown.png?width=655&height=677)
 
