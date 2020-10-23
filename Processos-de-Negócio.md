@@ -14,6 +14,6 @@
 <a id="entregaRestaurante" class="anchor" aria-hidden="true"></a>
 ![Regra de negócio](https://media.discordapp.net/attachments/766800844825427999/767086084080533534/unknown.png?width=655&height=677)
 
-### Acompanhar entrega - Visão Cliente/Aplicativo
+### Acompanhar entrega - Visão Cliente
 <a id="entregaCliente" class="anchor" aria-hidden="true"></a>
 ![Regra de negócio](https://media.discordapp.net/attachments/766800844825427999/767086571505188914/unknown.png?width=661&height=677)
