@@ -42,7 +42,7 @@
 2. Sistema possibilita o acompanhamento da entrega após o pedido ser feito.
 
 **Fluxo Alternativo (2) :**
-* O sistema desabilita o acompanhamento da entrega caso Cliente ou Restaurante cancele o pedido por algum motivo específico..
+* O sistema desabilita o acompanhamento da entrega caso Cliente ou Restaurante cancele o pedido por algum motivo específico.
 
 ***
 
