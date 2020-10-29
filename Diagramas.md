@@ -15,7 +15,7 @@
 ## Diagrama de caso de uso
 
 <p align="center">
-<img src="https://media.discordapp.net/attachments/766800844825427999/766801003151622155/unknown.png?width=691&height=677"></img>
+<img src="https://cdn.discordapp.com/attachments/766800844825427999/771389298586812416/unknown.png?width=691&height=677"></img>
 </p>
 
 ## Dicionário de dados do caso de uso
