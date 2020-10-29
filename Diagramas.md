@@ -58,6 +58,13 @@
 <td align="center">Escrever feedback da entrega via aplicativo</td>
 </tr>
 <tr>
+<td align="center"></td>
+<td align="center"></td>
+
+<td align="center">Avaliar Entrega</td>
+<td align="center">Escrever feedback da entrega via aplicativo</td>
+</tr>
+<tr>
 <td align="center">Restaurante</td>
 <td align="center">Ator</td>
 <td align="center">Ver pedido</td>
