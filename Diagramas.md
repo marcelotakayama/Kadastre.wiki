@@ -61,8 +61,8 @@
 <td align="center"></td>
 <td align="center"></td>
 
-<td align="center">Avaliar Entrega</td>
-<td align="center">Escrever feedback da entrega via aplicativo</td>
+<td align="center">Ver Pedido</td>
+<td align="center">Visualizar o pedido que realizou</td>
 </tr>
 <tr>
 <td align="center">Restaurante</td>
