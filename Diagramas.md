@@ -36,6 +36,17 @@
 <td align="center">Requisitar Pedido</td>
 <td align="center">Escolher restaurante e encomendar o pedido pelo aplicativo</td>
 </tr>
+
+<tr>
+<td align="center"></td>
+<td align="center"></td>
+
+<td align="center">Ver Pedido</td>
+<td align="center">Visualizar o pedido que realizou</td>
+</tr>
+
+
+
 <tr>
 <td align="center"></td>
 <td align="center"></td>
@@ -57,13 +68,7 @@
 <td align="center">Avaliar Entrega</td>
 <td align="center">Escrever feedback da entrega via aplicativo</td>
 </tr>
-<tr>
-<td align="center"></td>
-<td align="center"></td>
 
-<td align="center">Ver Pedido</td>
-<td align="center">Visualizar o pedido que realizou</td>
-</tr>
 <tr>
 <td align="center">Restaurante</td>
 <td align="center">Ator</td>
