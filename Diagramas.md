@@ -42,7 +42,7 @@
 <td align="center"></td>
 
 <td align="center">Ver Pedido</td>
-<td align="center">Visualizar o pedido que realizou</td>
+<td align="center">Visualizar o pedido que foi feito</td>
 </tr>
 
 
