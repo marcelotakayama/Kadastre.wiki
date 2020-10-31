@@ -29,6 +29,19 @@
 * <a href="https://github.com/marcelotakayama/Kadastre/wiki/Diagramas#diagramaUso">Diagrama de caso de uso</a>
 * <a href="https://github.com/marcelotakayama/Kadastre/wiki/Diagramas#fluxograma">Fluxograma</a>
 
+<h3>Protótipos de tela</h3>
+
+<b>Todos os protótipos</b>
+
+* <a href="https://github.com/marcelotakayama/Kadastre/wiki/Protótipos-Cliente">Telas do cliente</a>
+* <a href="https://github.com/marcelotakayama/Kadastre/wiki/Protótipos-Restaurante">Telas do restaurante</a>
+
+<b>Protótipos das especificações de caso de uso</b>
+
+* <a href="https://github.com/marcelotakayama/Kadastre/wiki/Protótipo-fazer-pedido">Fazer pedido</a>
+* <a href="https://github.com/marcelotakayama/Kadastre/wiki/Protótipo-acompanhar-entrega">Acompanhar entrega</a>
+* <a href="https://github.com/marcelotakayama/Kadastre/wiki/Protótipo-realizar-pagamento">Realizar pagamento</a>
+
 <h3>Documentações</h3>
 
 * <a href="https://github.com/marcelotakayama/Kadastre/wiki/Documentações#lista-de-atividades-que-cada-ator-participa">Lista de atividades que cada elemento participa</a>
