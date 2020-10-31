@@ -15,7 +15,7 @@
 ## Tela principal
 
 <p align="center">
-<img src="https://media.discordapp.net/attachments/729586950784417803/772195787139842119/unknown.png"></img>
+<img src="https://media.discordapp.net/attachments/772150024896905246/772152773155225631/unknown.png?width=948&height=677"></img>
 </p>
 
 ## Tela de pedidos
