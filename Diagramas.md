@@ -7,7 +7,7 @@
 ## Dicionário de dados do diagrama de classes
 
 <p align="center">
-<img src="https://media.discordapp.net/attachments/766800844825427999/766813587918159942/unknown.png?width=689&height=677"></img>
+<img src="https://cdn.discordapp.com/attachments/766800844825427999/772063725939064862/unknown.png?width=689&height=677"></img>
 </p>
 
 <a id="diagramaUso" class="anchor" aria-hidden="true"></a>
