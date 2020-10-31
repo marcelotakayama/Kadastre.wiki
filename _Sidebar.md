@@ -27,9 +27,9 @@
 
 <b>Protótipos das especificações de caso de uso</b>
 
-* <a href="https://github.com/marcelotakayama/Kadastre/wiki/Protótipo-fazer-pedido">Protótipo de fazer pedido</a>
-* <a href="https://github.com/marcelotakayama/Kadastre/wiki/Protótipo-acompanhar-entrega">Protótipo de acompanhar entrega</a>
-* <a href="https://github.com/marcelotakayama/Kadastre/wiki/Protótipo-realizar-pagamento"> Protótipo de realizar pagamento</a>
+* <a href="https://github.com/marcelotakayama/Kadastre/wiki/Protótipo-fazer-pedido">Protótipo fazer pedido</a>
+* <a href="https://github.com/marcelotakayama/Kadastre/wiki/Protótipo-acompanhar-entrega">Protótipo acompanhar entrega</a>
+* <a href="https://github.com/marcelotakayama/Kadastre/wiki/Protótipo-realizar-pagamento"> Protótipo realizar pagamento</a>
 
 <h2>Documentações</h2>
 
