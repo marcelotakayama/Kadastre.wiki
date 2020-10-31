@@ -1,7 +1,7 @@
 ## Diagrama de classe de domínio
 
 <p align="center">
-<img src="https://cdn.discordapp.com/attachments/766800844825427999/771852314264862750/unknown.png?width=730&height=677"></img>
+<img src="https://cdn.discordapp.com/attachments/766800844825427999/771982003221430282/unknown.png?width=730&height=677"></img>
 </p>
 
 ## Dicionário de dados do diagrama de classes
