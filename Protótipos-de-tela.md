@@ -2,7 +2,7 @@
 
 <a href="https://github.com/marcelotakayama/Kadastre/wiki/Protótipos-Cliente">Telas do Cliente</a>
 
-<a href="https://github.com/marcelotakayama/Kadastre/wiki/Especificações-de-casos-de-uso">Telas do Restaurante</a>
+<a href="https://github.com/marcelotakayama/Kadastre/wiki/Protótipos-Restaurante">Telas do Restaurante</a>
 
 # Protótipos das especificações de caso de uso
 
