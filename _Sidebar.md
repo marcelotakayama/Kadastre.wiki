@@ -18,6 +18,19 @@
 
 * <a href="https://github.com/marcelotakayama/Kadastre/wiki/Diagramas">Página com os diagramas</a>
 
+<h3>Protótipos de tela</h3>
+
+<b>Todos os protótipos</b>
+
+* <a href="https://github.com/marcelotakayama/Kadastre/wiki/Protótipos-Cliente">Telas do cliente</a>
+* <a href="https://github.com/marcelotakayama/Kadastre/wiki/Protótipos-Restaurante">Telas do restaurante</a>
+
+<b>Protótipos das especificações de caso de uso</b>
+
+* <a href="https://github.com/marcelotakayama/Kadastre/wiki/Protótipo-fazer-pedido">Fazer pedido</a>
+* <a href="https://github.com/marcelotakayama/Kadastre/wiki/Protótipo-acompanhar-entrega">Acompanhar entrega</a>
+* <a href="https://github.com/marcelotakayama/Kadastre/wiki/Protótipo-realizar-pagamento">Realizar pagamento</a>
+
 <h2>Documentações</h2>
 
 * <a href="https://github.com/marcelotakayama/Kadastre/wiki/Documentações">Página com documentações gerais do projeto</a>
