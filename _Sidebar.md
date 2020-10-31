@@ -18,7 +18,7 @@
 
 * <a href="https://github.com/marcelotakayama/Kadastre/wiki/Diagramas">Página com os diagramas</a>
 
-<h3>Protótipos de tela</h3>
+<h2>Protótipos de tela</h2>
 
 <b>Todos os protótipos</b>
 
