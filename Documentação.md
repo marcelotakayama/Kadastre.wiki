@@ -42,10 +42,9 @@
 * <a href="https://github.com/marcelotakayama/Kadastre/wiki/Protótipo-acompanhar-entrega">Protótipo de acompanhar entrega</a>
 * <a href="https://github.com/marcelotakayama/Kadastre/wiki/Protótipo-realizar-pagamento"> Protótipo de realizar pagamento</a>
 
-<h3>Documentações</h3>
+<h3>Documentações gerais</h3>
 
 * <a href="https://github.com/marcelotakayama/Kadastre/wiki/Documentações#lista-de-atividades-que-cada-ator-participa">Lista de atividades que cada elemento participa</a>
-* <a href="https://github.com/marcelotakayama/Kadastre/wiki/Documentações#dicionário-de-dados">Dicionário de Dados</a>
 
 <h3>Especificações dos casos de uso</h3>
 
