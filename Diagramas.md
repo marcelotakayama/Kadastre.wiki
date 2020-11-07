@@ -54,13 +54,7 @@
 <td align="center">Acompanhar Entrega</td>
 <td align="center">Acompanhar envio do pedido</td>
 </tr>
-<tr>
-<td align="center"></td>
-<td align="center"></td>
 
-<td align="center">Pagar Pedido</td>
-<td align="center">Pagar pedido pelo sistema</td>
-</tr>
 <tr>
 <td align="center"></td>
 <td align="center"></td>
@@ -68,6 +62,16 @@
 <td align="center">Cancelar Entrega</td>
 <td align="center">Cancelamento da entrega caso necessário</td>
 </tr>
+
+
+<tr>
+<td align="center"></td>
+<td align="center"></td>
+
+<td align="center">Pagar Pedido</td>
+<td align="center">Pagar pedido pelo sistema</td>
+</tr>
+
 
 <tr>
 <td align="center">Restaurante</td>
@@ -82,13 +86,7 @@
 <td align="center">Acompanhar entrega</td>
 <td align="center">Acompanhar o envio do pedido</td>
 </tr>
-<tr>
-<td align="center"></td>
-<td align="center"></td>
 
-<td align="center">Receber Pagamento</td>
-<td align="center">Emitir e aceitar pagamento via aplicativo</td>
-</tr>
 <tr>
 <td align="center"></td>
 <td align="center"></td>
@@ -96,6 +94,16 @@
 <td align="center">Cancelar Entrega</td>
 <td align="center">Possibilidade de cancelar a entrega requisitada pelo Cliente</td>
 </tr>
+
+
+<tr>
+<td align="center"></td>
+<td align="center"></td>
+
+<td align="center">Receber Pagamento</td>
+<td align="center">Emitir e aceitar pagamento via aplicativo</td>
+</tr>
+
 </tbody>
 </table>
 
