@@ -63,7 +63,7 @@
 ## Tela de pedido entregue
 
 <p align="center">
-<img src="https://media.discordapp.net/attachments/772150024896905246/772151999684673536/unknown.png?width=947&height=677"></img>
+<img src="https://cdn.discordapp.com/attachments/772150024896905246/774744890063323136/unknown.png?width=947&height=677"></img>
 </p>
 
 ## Tela do processo de pagamento
