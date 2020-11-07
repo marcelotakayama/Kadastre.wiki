@@ -89,6 +89,13 @@
 <td align="center">Receber Pagamento</td>
 <td align="center">Emitir e aceitar pagamento via aplicativo</td>
 </tr>
+<tr>
+<td align="center"></td>
+<td align="center"></td>
+
+<td align="center">Cancelar Entrega</td>
+<td align="center">Possibilidade de cancelar a entrega requisitada pelo Cliente</td>
+</tr>
 </tbody>
 </table>
 
