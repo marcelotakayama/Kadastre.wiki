@@ -65,8 +65,8 @@
 <td align="center"></td>
 <td align="center"></td>
 
-<td align="center">Avaliar Entrega</td>
-<td align="center">Escrever feedback da entrega via aplicativo</td>
+<td align="center">Cancelar Entrega</td>
+<td align="center">Cancelamento da entrega caso necessário</td>
 </tr>
 
 <tr>
