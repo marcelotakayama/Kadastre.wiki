@@ -45,7 +45,7 @@
 ## Tela de pedido aceito pelo restaurante 
 
 <p align="center">
-<img src="https://media.discordapp.net/attachments/772150024896905246/772151624540880957/unknown.png?width=947&height=677"></img>
+<img src="https://cdn.discordapp.com/attachments/772150024896905246/774745019088896020/unknown.png?width=947&height=677"></img>
 </p>
 
 ## Tela de acompanhamento de entrega 
