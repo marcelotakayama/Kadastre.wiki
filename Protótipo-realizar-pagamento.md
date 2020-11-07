@@ -57,5 +57,5 @@
 ## Tela de finalização de compra 
 
 <p align="center">
-<img src="https://media.discordapp.net/attachments/772150024896905246/772152388039344169/unknown.png?width=948&height=677"></img>
+<img src="https://cdn.discordapp.com/attachments/772150024896905246/774741867270766612/unknown.png?width=948&height=677"></img>
 </p>
