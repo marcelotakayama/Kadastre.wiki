@@ -27,6 +27,7 @@
 * <a href="https://github.com/marcelotakayama/Kadastre/wiki/Diagramas#diagrama-de-classe-de-domínio">Diagrama de classe de domínio</a>
 * <a href="https://github.com/marcelotakayama/Kadastre/wiki/Diagramas#dicionário-de-dados-do-diagrama-de-classes">Dicionário de dados do diagrama de classes</a>
 * <a href="https://github.com/marcelotakayama/Kadastre/wiki/Diagramas#diagramaUso">Diagrama de caso de uso</a>
+* <a href="https://github.com/marcelotakayama/Kadastre/wiki/Diagramas#dicionário-de-dados-do-caso-de-uso">Dicionário de dados do diagrama de caso de uso</a>
 * <a href="https://github.com/marcelotakayama/Kadastre/wiki/Diagramas#diagramaUso">Diagramas de sequência</a>
 * <a href="https://github.com/marcelotakayama/Kadastre/wiki/Diagramas#fluxograma">Fluxograma</a>
 
