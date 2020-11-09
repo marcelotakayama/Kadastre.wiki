@@ -110,24 +110,30 @@
 ## Diagramas de sequência
 
 <h3>Fazer pedido</h3>
+
 `Feito por Rafael Lua`
+
 <p align="center">
 <img src="https://media.discordapp.net/attachments/766800844825427999/775432773782601818/unknown.png"></img>
 </p>
 
-<b>Efetuar pagamento</b>
+<h3>Efetuar pagamento</h3>
+
 `Feito por Marcelo Takayama`
+
 <p align="center">
 <img src="https://media.discordapp.net/attachments/766800844825427999/775432978146000906/unknown.png"></img>
 </p>
 
-<b>Acompanhar entrega</b>
+<h3>Acompanhar entrega</h3>
+
 `Feito por Cássio Kineipe`
+
 <p align="center">
 <img src="https://media.discordapp.net/attachments/766800844825427999/775432978146000906/unknown.png"></img>
 </p>
 
-<b>Diagrama completo</b>
+<h3>Diagrama completo</h3>
 <p align="center">
 <img src="https://media.discordapp.net/attachments/766800844825427999/775433960699723826/unknown.png"></img>
 </p>
