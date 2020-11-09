@@ -109,7 +109,7 @@
 
 ## Diagramas de sequência
 
-<b>Fazer pedido</b>
+<h3>Fazer pedido</h3>
 `Feito por Rafael Lua`
 <p align="center">
 <img src="https://media.discordapp.net/attachments/766800844825427999/775432773782601818/unknown.png"></img>
