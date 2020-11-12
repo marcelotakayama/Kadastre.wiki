@@ -130,7 +130,7 @@
 `Feito por Cássio Kineipe`
 
 <p align="center">
-<img src="https://media.discordapp.net/attachments/766800844825427999/775432978146000906/unknown.png"></img>
+<img src="https://media.discordapp.net/attachments/766800844825427999/775433496037949490/unknown.png"></img>
 </p>
 
 <h3>Diagrama completo</h3>
