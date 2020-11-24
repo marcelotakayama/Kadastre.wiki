@@ -114,7 +114,7 @@
 `Feito por Rafael Lua`
 
 <p align="center">
-<img src="https://media.discordapp.net/attachments/766800844825427999/779869188286054450/unknown.png?width=439&height=677"></img>
+<img src="https://cdn.discordapp.com/attachments/766800844825427999/780913916238364672/unknown.png?width=439&height=677"></img>
 </p>
 
 
@@ -124,14 +124,14 @@
 `Feito por Cássio Kineipe`
 
 <p align="center">
-<img src="https://media.discordapp.net/attachments/766800844825427999/779869973819686945/unknown.png"></img>
+<img src="https://cdn.discordapp.com/attachments/766800844825427999/780914018264678400/unknown.png"></img>
 </p>
 <h3>Efetuar pagamento</h3>
 
 `Feito por Marcelo Takayama`
 
 <p align="center">
-<img src="https://media.discordapp.net/attachments/766800844825427999/779872499033702420/unknown.png"></img>
+<img src="https://cdn.discordapp.com/attachments/766800844825427999/780914127236366336/unknown.png"></img>
 </p>
 <h3>Diagrama completo</h3>
 <p align="center">
