@@ -135,7 +135,7 @@
 </p>
 <h3>Diagrama completo</h3>
 <p align="center">
-<img src="https://media.discordapp.net/attachments/766800844825427999/775433960699723826/unknown.png"></img>
+<img src="https://cdn.discordapp.com/attachments/766800844825427999/780915282943934494/unknown.png"></img>
 </p>
 
 
