@@ -114,7 +114,7 @@
 `Feito por Rafael Lua`
 
 <p align="center">
-<img src="https://cdn.discordapp.com/attachments/766800844825427999/780913916238364672/unknown.png?width=439&height=677"></img>
+<img src="https://cdn.discordapp.com/attachments/766800844825427999/780922590717673492/unknown.png?width=439&height=677"></img>
 </p>
 
 
