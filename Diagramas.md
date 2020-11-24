@@ -131,7 +131,7 @@
 `Feito por Marcelo Takayama`
 
 <p align="center">
-<img src="https://cdn.discordapp.com/attachments/766800844825427999/780914127236366336/unknown.png"></img>
+<img src="https://cdn.discordapp.com/attachments/766800844825427999/780924746236952626/unknown.png"></img>
 </p>
 <h3>Diagrama completo</h3>
 <p align="center">
