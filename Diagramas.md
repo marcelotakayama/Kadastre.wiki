@@ -117,8 +117,6 @@
 <img src="https://media.discordapp.net/attachments/766800844825427999/780922590717673492/unknown.png"></img>
 </p>
 
-
-
 <h3>Acompanhar entrega</h3>
 
 `Feito por Cássio Kineipe`
@@ -126,6 +124,7 @@
 <p align="center">
 <img src="https://cdn.discordapp.com/attachments/766800844825427999/780914018264678400/unknown.png"></img>
 </p>
+
 <h3>Efetuar pagamento</h3>
 
 `Feito por Marcelo Takayama`
@@ -139,6 +138,31 @@
 <img src="https://cdn.discordapp.com/attachments/766800844825427999/780915282943934494/unknown.png"></img>
 </p>
 
+## Diagrama de Classe de Projeto
+
+<h3>Fazer pedido</h3>
+
+`Feito por Rafael Lua`
+
+<p align="center">
+<img src="https://media.discordapp.net/attachments/766800844825427999/781212521817571408/unknown.png"></img>
+</p>
+
+<h3>Acompanhar entrega</h3>
+
+`Feito por Cássio Kineipe`
+
+<p align="center">
+<img src="https://media.discordapp.net/attachments/766800844825427999/781214276865884180/unknown.png"></img>
+</p>
+
+<h3>Efetuar pagamento</h3>
+
+`Feito por Marcelo Takayama`
+
+<p align="center">
+<img src="https://media.discordapp.net/attachments/766800844825427999/781215859477053450/unknown.png"></img>
+</p>
 
 
 ## Fluxograma
