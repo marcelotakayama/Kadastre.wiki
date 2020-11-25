@@ -124,7 +124,7 @@
 `Feito por Cássio Kineipe`
 
 <p align="center">
-<img src="https://media.discordapp.net/attachments/766800844825427999/780924746236952626/unknown.png"></img>
+<img src="https://cdn.discordapp.com/attachments/766800844825427999/780914018264678400/unknown.png"></img>
 </p>
 <h3>Efetuar pagamento</h3>
 
