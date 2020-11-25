@@ -29,6 +29,7 @@
 * <a href="https://github.com/marcelotakayama/Kadastre/wiki/Diagramas#diagramaUso">Diagrama de caso de uso</a>
 * <a href="https://github.com/marcelotakayama/Kadastre/wiki/Diagramas#dicionário-de-dados-do-caso-de-uso">Dicionário de dados do diagrama de caso de uso</a>
 * <a href="https://github.com/marcelotakayama/Kadastre/wiki/Diagramas#diagramas-de-sequência">Diagramas de sequência</a>
+* <a href="https://github.com/marcelotakayama/Kadastre/wiki/Diagramas#diagrama-de-classe-de-projeto">Diagrama de Classe de Projeto</a>
 * <a href="https://github.com/marcelotakayama/Kadastre/wiki/Diagramas#fluxograma">Fluxograma</a>
 
 <h3>Protótipos de tela</h3>
