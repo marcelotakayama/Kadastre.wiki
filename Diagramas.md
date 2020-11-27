@@ -113,6 +113,12 @@
 
 `Feito por Rafael Lua`
 
+<b>Inicial</b>
+<p align="center">
+<img src="https://media.discordapp.net/attachments/766800844825427999/779869188286054450/unknown.png?width=439&height=677"></img>
+</p>
+
+<b>Extendido</b>
 <p align="center">
 <img src="https://media.discordapp.net/attachments/766800844825427999/780922590717673492/unknown.png"></img>
 </p>
@@ -121,6 +127,12 @@
 
 `Feito por Cássio Kineipe`
 
+<b>Inicial</b>
+<p align="center">
+<img src="https://media.discordapp.net/attachments/766800844825427999/779869973819686945/unknown.png"></img>
+</p>
+
+<b>Extendido</b>
 <p align="center">
 <img src="https://cdn.discordapp.com/attachments/766800844825427999/780914018264678400/unknown.png"></img>
 </p>
@@ -129,6 +141,12 @@
 
 `Feito por Marcelo Takayama`
 
+<b>Inicial</b>
+<p align="center">
+<img src="https://media.discordapp.net/attachments/766800844825427999/779872499033702420/unknown.png"></img>
+</p>
+
+<b>Extendido</b>
 <p align="center">
 <img src="https://media.discordapp.net/attachments/766800844825427999/780925474984558652/unknown.png"></img>
 </p>
