@@ -14,10 +14,13 @@
 
 **Fluxo Principal:**
 
-1. Cliente faz o pedido.
-2. Sistema averigua positivamente o pedido e notifica restaurante.
 
-**Fluxo Alternativo (2) :**
+1. Cliente entra no estado de fazer pedido.
+2. Sistema carrega produtos disponíveis
+3. Cliente escolhe os produtos desejados
+4. Sistema averigua positivamente o pedido e notifica restaurante.
+
+**Fluxo Alternativo (4) :**
 * O sistema pode recusar o pedido, seja por este ser invalido ou não estar mais disponível, levando a possibilidade do caso de uso ser encerrado.
 
 ***
