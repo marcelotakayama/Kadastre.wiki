@@ -115,7 +115,7 @@
 
 <b>Inicial</b>
 <p align="center">
-<img src="https://media.discordapp.net/attachments/766800844825427999/779869188286054450/unknown.png?width=339&height=577"></img>
+<img src="https://cdn.discordapp.com/attachments/766800844825427999/782675398722060299/unknown.png?width=339&height=577"></img>
 </p>
 
 <b>Extendido</b>
