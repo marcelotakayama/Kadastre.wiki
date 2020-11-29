@@ -15,7 +15,7 @@
 **Fluxo Principal:**
 
 
-1. Cliente entra no estado de fazer pedido.
+1. Cliente entra no estado de ver produtos.
 2. Sistema carrega produtos disponíveis
 3. Cliente escolhe os produtos desejados
 4. Sistema averigua positivamente o pedido e notifica restaurante.
