@@ -120,7 +120,7 @@
 
 <b>Extendido</b>
 <p align="center">
-<img src="https://media.discordapp.net/attachments/766800844825427999/780922590717673492/unknown.png"></img>
+<img src="https://cdn.discordapp.com/attachments/766800844825427999/782675715052535859/unknown.png"></img>
 </p>
 
 <h3>Acompanhar entrega</h3>
