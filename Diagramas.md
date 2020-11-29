@@ -163,7 +163,7 @@
 `Feito por Rafael Lua`
 
 <p align="center">
-<img src="https://cdn.discordapp.com/attachments/766800844825427999/782684821284847616/unknown.png"></img>
+<img src="https://cdn.discordapp.com/attachments/766800844825427999/782685337024725082/unknown.png"></img>
 </p>
 
 <h3>Acompanhar entrega</h3>
