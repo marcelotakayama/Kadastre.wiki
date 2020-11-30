@@ -120,7 +120,7 @@
 
 <b>Extendido</b>
 <p align="center">
-<img src="https://cdn.discordapp.com/attachments/766800844825427999/782675715052535859/unknown.png"></img>
+<img src="https://cdn.discordapp.com/attachments/766800844825427999/782934559745638400/unknown.png"></img>
 </p>
 
 <h3>Acompanhar entrega</h3>
@@ -134,7 +134,7 @@
 
 <b>Extendido</b>
 <p align="center">
-<img src="https://cdn.discordapp.com/attachments/766800844825427999/780914018264678400/unknown.png"></img>
+<img src="https://cdn.discordapp.com/attachments/766800844825427999/782934695230832680/unknown.png"></img>
 </p>
 
 <h3>Efetuar pagamento</h3>
@@ -148,7 +148,7 @@
 
 <b>Extendido</b>
 <p align="center">
-<img src="https://media.discordapp.net/attachments/766800844825427999/780925474984558652/unknown.png"></img>
+<img src="https://cdn.discordapp.com/attachments/766800844825427999/782935325391454248/unknown.png"></img>
 </p>
 
 <h3>Diagrama completo</h3>
