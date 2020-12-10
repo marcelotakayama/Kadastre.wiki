@@ -151,10 +151,6 @@
 <img src="https://cdn.discordapp.com/attachments/766800844825427999/782935325391454248/unknown.png"></img>
 </p>
 
-<h3>Diagrama completo</h3>
-<p align="center">
-<img src="https://cdn.discordapp.com/attachments/766800844825427999/782676504043192361/unknown.png"></img>
-</p>
 
 ## Diagrama de Classe de Projeto
 
